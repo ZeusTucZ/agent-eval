@@ -126,7 +126,7 @@ jobs:
           cat report.md >> "$GITHUB_STEP_SUMMARY"
 
       # Everything needed to see why a check came out as it did, including full error messages.
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         if: always() && steps.key.outputs.skip != 'true'
         with:
           name: agent-eval-results
