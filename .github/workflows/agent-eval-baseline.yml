@@ -76,7 +76,7 @@ jobs:
       - name: Check the run is usable
         run: python -m agenteval.gate baseline.db baseline.db
 
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         with:
           name: agent-eval-baseline
           path: baseline.db
